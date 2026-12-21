@@ -1,0 +1,49 @@
+.tl-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 10px;
+  background: var(--neutral-50);
+  border-radius: var(--radius-md);
+}
+.tl-card__date {
+  font: 500 14px/normal var(--font-meta);
+  color: var(--primary-700);
+}
+.tl-card__date strong { font-weight: 700; }
+.tl-card__place {
+  align-self: stretch;
+  padding: var(--s4) var(--s8);
+  font: var(--type-body-em);
+}
+.tl-card__body {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: var(--s4) 10px;
+  font: var(--type-body);
+}
+.tl-card__sources {
+  align-self: stretch;
+  margin: 0 10px;
+  padding: var(--s8) var(--s12) var(--s8) var(--s32);
+  background: var(--neutral-0);
+  border: 1px solid var(--neutral-300);
+  border-radius: var(--radius-sm);
+  font: var(--type-caption);
+  color: var(--neutral-700);
+}
+.tl-card__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  /* 24px icon + 8px padding in Figma; padded up to the 48px touch target */
+  width: var(--touch-min);
+  height: var(--touch-min);
+  margin: -8px;
+  border-radius: var(--radius-sm);
+}
+.tl-card__action img { display: block; }
+.tl-card__action[aria-expanded='true'] { background: var(--primary-100); }

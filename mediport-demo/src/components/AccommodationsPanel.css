@@ -1,0 +1,31 @@
+.accom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  padding: var(--s16);
+  background: var(--primary-100);
+  border-radius: var(--radius-md);
+}
+.accom__title {
+  font: var(--type-h2);
+  padding: 5px 0;
+}
+.accom__intro {
+  font: var(--type-body);
+  padding: 7px 0;
+}
+.accom__list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.accom__item {
+  padding: var(--s4) 0;
+}
+.accom__item-title {
+  font: 700 16px/24px var(--font-sans);
+}
+.accom__item-detail {
+  font: var(--type-caption);
+}

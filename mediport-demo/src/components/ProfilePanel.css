@@ -1,0 +1,39 @@
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  padding: 4px 19px;
+  margin: 0 5px;
+  background: var(--neutral-50);
+  border-radius: var(--radius-md);
+}
+.profile__avatar {
+  position: relative;
+  flex: none;
+  width: 97px;
+  height: 97px;
+  border-radius: 50%;
+  background: #d38be5;
+  overflow: hidden;
+}
+/* Figma inset: 10.66% top, 15.67% right, -1.33% bottom, 11.02% left */
+.profile__avatar img {
+  position: absolute;
+  top: 10.66%;
+  left: 11.02%;
+}
+.profile__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s8);
+}
+.profile__name {
+  font: var(--type-h1);
+  color: rgba(0, 0, 0, 0.8);
+}
+.profile__meta {
+  display: flex;
+  flex-direction: column;
+  font: 500 14px/normal var(--font-meta);
+  color: var(--text-muted);
+}

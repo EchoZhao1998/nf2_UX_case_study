@@ -1,0 +1,59 @@
+/*
+ * MediPort design tokens
+ * Source: Figma "Mediport-UI_Editable" → Foundation frame (2268:5888)
+ * and variables used on summary-snapshot-Fin (2235:3775).
+ */
+:root {
+  /* Primary (teal) */
+  --primary-100: #d4f2f4; /* tinted panels, e.g. Communication Accommodations */
+  --primary-300: #74e7da;
+  --primary-500: #189ab4; /* primary buttons, active tab */
+  --primary-700: #04445f; /* section headings, dates */
+
+  /* Neutrals */
+  --neutral-0: #ffffff;
+  --neutral-50: #fafaf7;  /* card background (Figma variable; Foundation sheet lists #F8FAFC) */
+  --neutral-100: #f1f5f9; /* toast / secondary surface */
+  --neutral-300: #cbd5e1; /* borders, dividers */
+  --neutral-500: #64748b; /* secondary + placeholder text */
+  --neutral-700: #334155; /* strong secondary text */
+  --neutral-900: #1f2933; /* primary text */
+  --text-muted: #909090;  /* profile meta line */
+  --icon-line: #33363f;
+
+  /* Typography — Roboto (body) + Inter (dates/meta) */
+  --font-sans: 'Roboto', system-ui, -apple-system, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  --font-meta: 'Inter', var(--font-sans);
+
+  --type-display: 700 32px/40px var(--font-sans);
+  --type-h1: 600 24px/32px var(--font-sans);
+  --type-h2: 600 20px/28px var(--font-sans);
+  --type-body: 400 16px/24px var(--font-sans);
+  --type-body-em: 500 16px/24px var(--font-sans);
+  --type-caption: 400 14px/20px var(--font-sans);
+  --type-caption-em: 500 14px/20px var(--font-sans);
+
+  /* Spacing (4-pt scale) */
+  --s4: 4px;
+  --s8: 8px;
+  --s12: 12px;
+  --s16: 16px;
+  --s24: 24px;
+  --s32: 32px;
+  --s48: 48px;
+
+  /* Layout — 4 columns, 16px gutter, 24px margins */
+  --page-max: 430px;
+  --page-margin: 24px;
+
+  /* Shape & elevation */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+  --shadow-tab: 0 2px 2px rgba(0, 0, 0, 0.25);
+
+  /* Accessibility */
+  --touch-min: 48px;
+  --focus-ring: 0 0 0 3px var(--primary-300);
+}

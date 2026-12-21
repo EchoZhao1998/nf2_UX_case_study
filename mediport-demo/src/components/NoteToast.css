@@ -1,0 +1,14 @@
+.note-toast {
+  display: flex;
+  align-items: center;
+  gap: var(--s8);
+  padding: var(--s16) var(--s12);
+  background: var(--neutral-100);
+  border: 1px solid var(--neutral-300);
+  border-radius: var(--radius-md);
+}
+.note-toast img { flex: none; display: block; }
+.note-toast p {
+  font: italic 400 14px/20px var(--font-sans);
+  color: #000;
+}

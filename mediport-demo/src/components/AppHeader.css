@@ -1,0 +1,20 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--s16) var(--s16) 0 var(--s16);
+}
+.app-header__actions {
+  display: flex;
+  gap: var(--s4);
+}
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  border-radius: var(--radius-sm);
+}
+.icon-btn img { display: block; }
+.icon-btn:hover { background: var(--neutral-100); }

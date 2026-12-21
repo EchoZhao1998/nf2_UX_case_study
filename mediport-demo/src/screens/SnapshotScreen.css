@@ -1,0 +1,38 @@
+.snapshot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s48);
+  padding: var(--s24) var(--s16) var(--s48);
+}
+/* Figma: profile → accommodations gap is ~53px, keep it close to the 48 scale */
+.snap-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.snap-section__title {
+  font: var(--type-h1);
+  color: var(--primary-700);
+  padding-left: 11px;
+}
+.snap-section__text,
+.snap-section__list {
+  font: var(--type-body);
+  color: #000;
+  padding-left: 26px;
+  max-width: 390px;
+}
+.snap-section__text { text-indent: 1em; }
+.snap-section__list { padding-left: 50px; }
+.term {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.timeline {
+  list-style: none;
+  padding: var(--s16) 17px 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s8);
+}
+.snapshot > .note-toast { margin: 0 19px; }
